@@ -1,4 +1,7 @@
 // Point d'entrée unique des styles : importé dans main.jsx
 @use 'base/base';
-@use 'components/header';
-@use 'components/footer';
+@use 'layout/header';
+@use 'layout/footer';
+@use 'components/banner';
+@use 'components/card';
+@use 'pages/home';
