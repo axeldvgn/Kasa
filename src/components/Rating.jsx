@@ -2,7 +2,7 @@ function Rating({ rating }) {
   const stars = [1, 2, 3, 4, 5]
 
   return (
-    <div className="rating" aria-label={`Note : ${rating} sur 5`}>
+    <div className="rating" role="img" aria-label={`Note : ${rating} sur 5`}>
       {stars.map((star) => (
         <svg
           key={star}

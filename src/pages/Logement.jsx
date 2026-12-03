@@ -17,7 +17,7 @@ function Logement() {
       <Gallery pictures={logement.pictures} title={logement.title} />
       <div className="logement_infos">
         <div className="logement_main">
-          <h1 className="logement_title">{logement.title}</h1>
+          <h2 className="logement_title">{logement.title}</h2>
           <p className="logement_location">{logement.location}</p>
           <Tags tags={logement.tags} />
         </div>

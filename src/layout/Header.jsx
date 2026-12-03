@@ -4,9 +4,11 @@ import logo from '../img/logo.svg'
 function Header() {
   return (
     <header className="header">
-      <Link to="/">
-        <img className="header_logo" src={logo} alt="Kasa" />
-      </Link>
+      <h1 className="header_title">
+        <Link to="/">
+          <img className="header_logo" src={logo} alt="Kasa" />
+        </Link>
+      </h1>
       <nav>
         <ul className="header_nav">
           <li>
