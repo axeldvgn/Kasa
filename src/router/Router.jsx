@@ -8,7 +8,7 @@ import NotFound from '../pages/NotFound'
 
 function Router() {
   return (
-    <BrowserRouter basename={import.meta.env.BASE_URL}>
+    <BrowserRouter>
       <Header />
       <main>
         <Routes>
