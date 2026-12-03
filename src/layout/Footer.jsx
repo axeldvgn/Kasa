@@ -5,9 +5,9 @@ function Footer() {
   return (
     <footer className="footer">
       <Link to="/">
-        <img className="footer__logo" src={logo} alt="Kasa" />
+        <img className="footer_logo" src={logo} alt="Kasa" />
       </Link>
-      <p className="footer__text">© 2020 Kasa. All rights reserved</p>
+      <p className="footer_text">© 2020 Kasa. All rights reserved</p>
     </footer>
   )
 }

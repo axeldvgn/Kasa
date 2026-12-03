@@ -1,0 +1,26 @@
+@use '../base' as *;
+
+.notfound {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 66px 0 100px;
+    text-align: center;
+    font-weight: 500;
+    color: $color-primary;
+    gap: 50px;
+}
+
+.notfound_title {
+    font-size: 288px;
+}
+
+.notfound_text {
+    font-size: 36px;
+}
+
+.notfound_link {
+    color: $color-black;
+    font-size: 18px;
+    text-decoration: underline;
+}

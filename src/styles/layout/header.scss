@@ -1,28 +1,27 @@
-@use '../base/base' as *;
-
+@use '../base' as *;
 .header {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  padding: 40px 100px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 40px 100px;
+}
 
-  &__logo {
+.header_logo {
     width: 210px;
-  }
+}
 
-  &__nav {
+.header_nav {
     display: flex;
     gap: 57px;
-  }
+}
 
-  &__link {
+.header_link {
     font-size: 24px;
     font-weight: 500;
     color: $color-black;
+}
 
-    &:hover,
-    &.active {
-      text-decoration: underline;
-    }
-  }
+.header_link:hover,
+.header_link.active {
+    text-decoration: underline;
 }

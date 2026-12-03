@@ -1,0 +1,185 @@
+@use 'base' as *;
+
+@media (max-width: 1024px) {
+    main {
+        padding: 0 50px;
+    }
+
+    .header {
+        padding: 40px 50px;
+    }
+
+    .cards {
+        grid-template-columns: repeat(2, 1fr);
+        margin-bottom: 50px;
+    }
+
+    .card {
+        max-width: none;
+    }
+
+    .logement_collapses {
+        gap: 30px;
+    }
+}
+
+@media (max-width: 767px) {
+    .banner_break {
+        display: block;
+    }
+
+    main {
+        padding: 0 20px;
+    }
+
+    .header {
+        padding: 20px;
+    }
+
+    .header_logo {
+        width: 145px;
+    }
+
+    .header_nav {
+        gap: 10px;
+    }
+
+    .header_link {
+        font-size: 12px;
+        text-transform: uppercase;
+    }
+
+    .banner {
+        height: 111px;
+        border-radius: 10px;
+        margin-bottom: 20px;
+    }
+
+    .banner_title {
+        left: 16px;
+        transform: translateY(-50%);
+        font-size: 24px;
+        text-align: left;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+        padding: 0;
+        gap: 20px;
+        background-color: transparent;
+    }
+
+    .card {
+        height: 255px;
+        aspect-ratio: auto;
+    }
+
+    .gallery {
+        height: 255px;
+        aspect-ratio: auto;
+        border-radius: 10px;
+        margin-bottom: 15px;
+    }
+
+    .gallery_arrow img {
+        width: 40px;
+        height: 50px;
+    }
+
+    .gallery_counter {
+        display: none;
+    }
+
+    .logement_infos {
+        flex-direction: column;
+        margin-bottom: 15px;
+    }
+
+    .logement_title {
+        font-size: 18px;
+    }
+
+    .logement_location {
+        margin-bottom: 10px;
+        font-size: 14px;
+    }
+
+    .tag {
+        min-width: 84px;
+        font-size: 10px;
+    }
+
+    .logement_side {
+        flex-direction: row-reverse;
+        align-items: center;
+        margin-top: 15px;
+    }
+
+    .host_name {
+        font-size: 12px;
+    }
+
+    .host_picture {
+        width: 32px;
+        height: 32px;
+    }
+
+    .rating {
+        gap: 6px;
+    }
+
+    .rating_star {
+        width: 15px;
+        height: 15px;
+    }
+
+    .logement_collapses {
+        flex-direction: column;
+        gap: 0;
+    }
+
+    .collapse_button {
+        padding: 6px 10px;
+        font-size: 13px;
+    }
+
+    .collapse_button::after {
+        width: 16px;
+        height: 9px;
+    }
+
+    .collapse_content {
+        padding: 20px 10px 10px;
+        font-size: 12px;
+    }
+
+    .about .collapse {
+        width: 100%;
+    }
+
+    .footer {
+        gap: 30px;
+        padding: 60px 20px 30px;
+    }
+
+    .footer_text {
+        font-size: 12px;
+    }
+
+    .notfound {
+        padding: 100px 0 80px;
+        gap: 40px;
+    }
+
+    .notfound_title {
+        font-size: 96px;
+    }
+
+    .notfound_text {
+        font-size: 18px;
+    }
+
+    .notfound_link {
+        font-size: 14px;
+    }
+}

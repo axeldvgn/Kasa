@@ -1,0 +1,20 @@
+@use '../base' as *;
+.host {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.host_name {
+    color: $color-primary;
+    font-size: 18px;
+    font-weight: 500;
+    text-align: right;
+}
+
+.host_picture {
+    width: 64px;
+    height: 64px;
+    border-radius: 50%;
+    object-fit: cover;
+}

@@ -1,0 +1,13 @@
+@use '../base' as *;
+
+.about {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.about .collapse {
+    width: 80%;
+}
+.about .collapse_content {
+    color: $color-black;
+}

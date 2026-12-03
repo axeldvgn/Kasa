@@ -5,15 +5,15 @@ function Header() {
   return (
     <header className="header">
       <Link to="/">
-        <img className="header__logo" src={logo} alt="Kasa" />
+        <img className="header_logo" src={logo} alt="Kasa" />
       </Link>
       <nav>
-        <ul className="header__nav">
+        <ul className="header_nav">
           <li>
-            <NavLink to="/" end className="header__link">Accueil</NavLink>
+            <NavLink to="/" end className="header_link">Accueil</NavLink>
           </li>
           <li>
-            <NavLink to="/a-propos" className="header__link">A Propos</NavLink>
+            <NavLink to="/a-propos" className="header_link">A Propos</NavLink>
           </li>
         </ul>
       </nav>

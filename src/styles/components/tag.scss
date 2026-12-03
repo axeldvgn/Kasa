@@ -1,0 +1,17 @@
+@use '../base' as *;
+.tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.tag {
+    min-width: 115px;
+    padding: 3px 15px;
+    border-radius: 10px;
+    background-color: $color-primary;
+    color: $color-white;
+    font-size: 14px;
+    font-weight: 700;
+    text-align: center;
+}

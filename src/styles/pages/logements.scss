@@ -1,0 +1,32 @@
+@use '../base' as *;
+.logement_infos {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 25px;
+}
+
+.logement_title {
+    color: $color-primary;
+    font-size: 36px;
+    font-weight: 500;
+}
+
+.logement_location {
+    margin-bottom: 20px;
+    color: $color-black;
+    font-size: 18px;
+    font-weight: 500;
+}
+
+.logement_side {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: flex-end;
+}
+
+.logement_collapses {
+    display: flex;
+    align-items: flex-start;
+    gap: 76px;
+}

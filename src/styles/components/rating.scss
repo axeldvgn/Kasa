@@ -1,0 +1,15 @@
+@use '../base' as *;
+.rating {
+    display: flex;
+    gap: 15px;
+}
+
+.rating_star {
+    width: 24px;
+    height: 24px;
+    fill: #e3e3e3;
+}
+
+.rating_star_active {
+    fill: $color-primary;
+}

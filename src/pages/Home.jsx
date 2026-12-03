@@ -6,7 +6,10 @@ import Card from '../components/Card'
 function Home() {
   return (
     <div>
-      <Banner image={bannerHome} title="Chez vous, partout et ailleurs" />
+      <Banner
+        image={bannerHome}
+        title={<>Chez vous, <span className="banner_break">partout et ailleurs</span></>}
+      />
       <section className="cards">
         {logements.map((logement) => (
           <Card

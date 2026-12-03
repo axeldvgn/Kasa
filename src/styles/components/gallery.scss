@@ -1,0 +1,52 @@
+@use '../base' as *;
+.gallery {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 5 / 2;
+    overflow: hidden;
+    border-radius: 25px;
+    margin-bottom: 30px;
+}
+
+.gallery_image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.gallery_arrow {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    border: none;
+    background: none;
+    cursor: pointer;
+}
+
+.gallery_arrow img {
+    display: block;
+    width: 96px;
+    height: 120px;
+}
+
+.gallery_arrow_left {
+    left: 0;
+}
+
+.gallery_arrow_right {
+    right: 0;
+}
+
+.gallery_arrow_right img {
+    transform: scaleX(-1);
+}
+
+.gallery_counter {
+    position: absolute;
+    bottom: 25px;
+    left: 50%;
+    transform: translateX(-50%);
+    color: $color-white;
+    font-size: 18px;
+    font-weight: 500;
+}
